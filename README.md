@@ -42,6 +42,7 @@ The platform focuses on improving accessibility for freelance chefs and providin
 
 \## 3. Features and Functionality
 
+<img width="525" height="265" alt="image" src="https://github.com/user-attachments/assets/688eeb3b-880a-4fc9-9594-2ed77eb2a3a0" />
 
 
 \### User Registration and Authentication
@@ -54,6 +55,7 @@ The platform focuses on improving accessibility for freelance chefs and providin
 
 \- Password management functionality.
 
+![Uploading image.png…]()
 
 
 \### Chef Profile Management
@@ -68,6 +70,7 @@ The platform focuses on improving accessibility for freelance chefs and providin
 
 \- Manage customer orders through the chef dashboard.
 
+<img width="505" height="244" alt="image" src="https://github.com/user-attachments/assets/dbd35275-1321-457d-b46b-2e91b64486c0" />
 
 
 \### Search and Filter
@@ -80,6 +83,7 @@ The platform focuses on improving accessibility for freelance chefs and providin
 
 \- Help customers find suitable chefs.
 
+<img width="510" height="245" alt="image" src="https://github.com/user-attachments/assets/ab1b9f2d-155f-4fb6-9634-0d0170ed1c10" />
 
 
 \### Booking System
@@ -102,6 +106,7 @@ The platform focuses on improving accessibility for freelance chefs and providin
 
 \- Update order status, including accepted, in progress and completed.
 
+<img width="525" height="257" alt="image" src="https://github.com/user-attachments/assets/d5b33a69-06e5-4633-b04d-c48220fea993" />
 
 
 \### Ratings and Reviews
@@ -114,6 +119,7 @@ The platform focuses on improving accessibility for freelance chefs and providin
 
 \- Support chef responses to customer feedback.
 
+<img width="516" height="248" alt="image" src="https://github.com/user-attachments/assets/dfedfe32-2c66-4b13-9924-c7aaadbf3fba" />
 
 
 \### Customer Support
